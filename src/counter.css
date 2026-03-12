@@ -1,0 +1,82 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body{
+    width:400px;
+    height:100vh;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    margin:30%;
+}
+
+/* Main container card */
+#container{
+
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:center;
+    margin-bottom:20px;
+    width:320px;
+    justify-content: center;
+}
+
+/* Title */
+h3{
+    margin-bottom:20px;
+    color:#333;
+}
+
+/* Counter text */
+#counter-text{
+    font-size:3rem;
+    font-weight:bold;
+    color:#4facfe;
+    margin-top:10px;
+}
+
+/* Buttons */
+.btn{
+    display:flex;
+    flex-direction: column;
+    border:none;
+    padding:12px 20px;
+    margin:8px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    color:white;
+    display:inline-block;
+}
+
+/* Up button */
+#upBtn{
+    background:#28a745;
+   
+}
+
+/* Down button */
+#downBtn{
+    background:#dc3545;
+    
+}
+
+/* Hover effects */
+.btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Active click */
+.btn:active{
+    transform:scale(0.96);
+}
